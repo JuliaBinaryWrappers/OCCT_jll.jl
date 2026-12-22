@@ -1,152 +1,152 @@
 [[OCCT]]
 arch = "aarch64"
-git-tree-sha1 = "d9dca75e25d1b9624e8a8d43b9ad18f2a4edbd43"
+git-tree-sha1 = "54bd53de667bfa78d4635efa775be9512d9f71a3"
 os = "macos"
 
     [[OCCT.download]]
-    sha256 = "d0fa5a5edfc96b363e2b6abfc9205ad43a38f61f97087f5fcfcde4d6cc5d3047"
-    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v7.9.3+0/OCCT.v7.9.3.aarch64-apple-darwin.tar.gz"
+    sha256 = "1bffbf5708bb8375b86e9f8c046cb9708523df9778a4b4fb3dca40ec7e212228"
+    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v8.0.2+0/OCCT.v8.0.2.aarch64-apple-darwin.tar.gz"
 [[OCCT]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "bb887c74c9e8e5de160b1994def8cf48ea467b94"
+git-tree-sha1 = "8ad36f2fb1dc51400ff31b8287532fb73fd9279b"
 libc = "glibc"
 os = "linux"
 
     [[OCCT.download]]
-    sha256 = "ada771d917980f0875756b55842e735410f48f3df0c2b9400b21ac49dd97cd1f"
-    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v7.9.3+0/OCCT.v7.9.3.aarch64-linux-gnu-cxx11.tar.gz"
+    sha256 = "09f1a1148b52303c195058d643e3f2cb7ccb275a229ffdd15a12208f4e7d0f4f"
+    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v8.0.2+0/OCCT.v8.0.2.aarch64-linux-gnu-cxx11.tar.gz"
 [[OCCT]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "5581e927d4a7d7f0a177c769befbfd9c45190f48"
+git-tree-sha1 = "8e074f5c2b713625eabaa6f4ab1efc1bc8ecc3c0"
 libc = "musl"
 os = "linux"
 
     [[OCCT.download]]
-    sha256 = "7811d37ddf1cbea6027d4dd871fdf858db9c990eead0d2a44b8c2db307608ab2"
-    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v7.9.3+0/OCCT.v7.9.3.aarch64-linux-musl-cxx11.tar.gz"
+    sha256 = "fcdc08c4048686dc7b6e7d48024fafd51973af730bac94d765026d70ce62310d"
+    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v8.0.2+0/OCCT.v8.0.2.aarch64-linux-musl-cxx11.tar.gz"
 [[OCCT]]
 arch = "aarch64"
-git-tree-sha1 = "ae2f0a6dc041a26eac80307db35921dea5c28c3f"
+git-tree-sha1 = "4886132e9f6d75e23d46341803edcccb4eb6f5b6"
 os = "freebsd"
 
     [[OCCT.download]]
-    sha256 = "8004d81de496219d806787011738dcc08181643589399e2a5d0d3456f8a6eac7"
-    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v7.9.3+0/OCCT.v7.9.3.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "4a1e7b6661781ceeedeb08db1ad37f4f2cb30c6b1cd139a202602660cd5e249f"
+    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v8.0.2+0/OCCT.v8.0.2.aarch64-unknown-freebsd.tar.gz"
 [[OCCT]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "3c32c88a70ee054b90ea6cfe6b1aedf84fb5bf47"
+git-tree-sha1 = "20a8f073652808be2d9babbfc3fc186f63f7393f"
 libc = "glibc"
 os = "linux"
 
     [[OCCT.download]]
-    sha256 = "e6da8ef962b56f89f18febffd7ee5c9aeb41054eb0a882711c455a26f8562d64"
-    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v7.9.3+0/OCCT.v7.9.3.armv7l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "ac9b7203d56e0679e6dd3ebae2ae999b4336eece9f057111aabe048720092dac"
+    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v8.0.2+0/OCCT.v8.0.2.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[OCCT]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b762df5017b9c2383a27b6bd1aa32acd4b31c141"
+git-tree-sha1 = "4acb163e10bba2e1a1f29d5563e30009ef5de053"
 libc = "musl"
 os = "linux"
 
     [[OCCT.download]]
-    sha256 = "777e89bac3a7566668f8d23cbcd3ae1f0c44ce35579eab0e1a8eaa8fd819db2d"
-    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v7.9.3+0/OCCT.v7.9.3.armv7l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "e7a08ea2b8a8fc870831bbd1746fa3b9ecfa0f2d64d32eb2b74060907ae2d5b2"
+    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v8.0.2+0/OCCT.v8.0.2.armv7l-linux-musleabihf-cxx11.tar.gz"
 [[OCCT]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "1f1a4d4139f2679b80498683d62f24a63260ced7"
+git-tree-sha1 = "67c29693e4bc01ea3d774f746cfa72ff73d5e3a8"
 libc = "glibc"
 os = "linux"
 
     [[OCCT.download]]
-    sha256 = "fbd7c1d484453f13f1d2eabdadf814182463dc5569e3c5765dc121bf29dffef4"
-    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v7.9.3+0/OCCT.v7.9.3.i686-linux-gnu-cxx11.tar.gz"
+    sha256 = "0345e09963be681b2284f658b811d7248af2e95e6244d8aca8833e6cd902e095"
+    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v8.0.2+0/OCCT.v8.0.2.i686-linux-gnu-cxx11.tar.gz"
 [[OCCT]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ea6d2e4cbb03495c3d7f8b59f9a6af87b5c87383"
+git-tree-sha1 = "85ccd79656e7062254238ba0228211c34fb1fa00"
 libc = "musl"
 os = "linux"
 
     [[OCCT.download]]
-    sha256 = "0e5585afe60102a0eb50c144cea89104e0b39222e7510d8ba08307f60255a1d0"
-    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v7.9.3+0/OCCT.v7.9.3.i686-linux-musl-cxx11.tar.gz"
+    sha256 = "52692a6f78d8ed9abe80f86be75548a65a45a214aeac706a24b0327d5de0f342"
+    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v8.0.2+0/OCCT.v8.0.2.i686-linux-musl-cxx11.tar.gz"
 [[OCCT]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "796f90c3fcb2d990a2162d36c58074710bcf36f7"
+git-tree-sha1 = "49df305c640a40fbf00dbafc78c2443e95700b41"
 os = "windows"
 
     [[OCCT.download]]
-    sha256 = "2076022e385dc7a6e807bab1ca5357b2552be7efb7700b86dbbbd4cf163240b5"
-    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v7.9.3+0/OCCT.v7.9.3.i686-w64-mingw32-cxx11.tar.gz"
+    sha256 = "4f56db85debe67a91c7d831332de1f53055eedb88beff32532503e6c0f67385e"
+    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v8.0.2+0/OCCT.v8.0.2.i686-w64-mingw32-cxx11.tar.gz"
 [[OCCT]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "c7a897a623244c83289111faf8ba56815623eadf"
+git-tree-sha1 = "fc37b920cf3d488dba5bab1871d3443b900677b8"
 libc = "glibc"
 os = "linux"
 
     [[OCCT.download]]
-    sha256 = "678e14c4327a10f6d2a346455ae8293e6a69bd4b416f62361b2b05cc368b09df"
-    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v7.9.3+0/OCCT.v7.9.3.powerpc64le-linux-gnu-cxx11.tar.gz"
+    sha256 = "3a6a5eba932c04b03ed4a4b1d56383ef61dc30a0bbc5a274ae721a552aa0cef8"
+    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v8.0.2+0/OCCT.v8.0.2.powerpc64le-linux-gnu-cxx11.tar.gz"
 [[OCCT]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ffd83f2e81c90ad251aa869402eb8a28d2135902"
+git-tree-sha1 = "1072f57eb192667eee5dfec9f561ac39ce73dd8e"
 libc = "glibc"
 os = "linux"
 
     [[OCCT.download]]
-    sha256 = "2a1a9edb2bb5e93e62cc739367b13001fcfc03c3c1241681a5ab3f5d172cdf82"
-    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v7.9.3+0/OCCT.v7.9.3.riscv64-linux-gnu-cxx11.tar.gz"
+    sha256 = "d196a6c16deba7d5a5ef6c68a03d456807aacd0ad9f0601747b8267460228d2c"
+    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v8.0.2+0/OCCT.v8.0.2.riscv64-linux-gnu-cxx11.tar.gz"
 [[OCCT]]
 arch = "x86_64"
-git-tree-sha1 = "30fab219209290339fec41913dcbc5be3894be09"
+git-tree-sha1 = "253c850f611f900f84391915d862c253ad3d9494"
 os = "macos"
 
     [[OCCT.download]]
-    sha256 = "ab267e30f57e90fea6820124ea4fb862c55b38db0ae0ce5e765207e03621003d"
-    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v7.9.3+0/OCCT.v7.9.3.x86_64-apple-darwin.tar.gz"
+    sha256 = "3873b4e87263c397783cbf5e954111520163d3599b2f27f26ea53237603ee264"
+    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v8.0.2+0/OCCT.v8.0.2.x86_64-apple-darwin.tar.gz"
 [[OCCT]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a90de827ca4b2bf6463835405c58236005f6a8f6"
+git-tree-sha1 = "8196f91a71cd90c99c3641e69c1c010d321102d5"
 libc = "glibc"
 os = "linux"
 
     [[OCCT.download]]
-    sha256 = "bddb34746319b7b994411079da05188720b69bf6d386f800974d4e743052f1e1"
-    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v7.9.3+0/OCCT.v7.9.3.x86_64-linux-gnu-cxx11.tar.gz"
+    sha256 = "8e29aaa23964c0c19e22794865ca7e9cbdc31f171ac345d6159827be97156b79"
+    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v8.0.2+0/OCCT.v8.0.2.x86_64-linux-gnu-cxx11.tar.gz"
 [[OCCT]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "12f212843df698d0528ae174e65cb0d772017d25"
+git-tree-sha1 = "405436df5cf551ba5a7c53f7ca062352297a8c20"
 libc = "musl"
 os = "linux"
 
     [[OCCT.download]]
-    sha256 = "4fdb7eeaf60e9de5dacec614e39637e9d4c20403cc5a1154d3a57e06bbedeac8"
-    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v7.9.3+0/OCCT.v7.9.3.x86_64-linux-musl-cxx11.tar.gz"
+    sha256 = "ef0556e331d625bf89416ddd7811d99b2714e061865eff97e00a7bf717ff4ee0"
+    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v8.0.2+0/OCCT.v8.0.2.x86_64-linux-musl-cxx11.tar.gz"
 [[OCCT]]
 arch = "x86_64"
-git-tree-sha1 = "269f56f3230c16150c65eeab8261d386b17a1e03"
+git-tree-sha1 = "f79b6d01644f610996a81f1675ac8c4e20fdc116"
 os = "freebsd"
 
     [[OCCT.download]]
-    sha256 = "d52c551bf6f3c3ab0cc3267b91af4c356e6e3a8bed8b7022135cbf577453a8cb"
-    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v7.9.3+0/OCCT.v7.9.3.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "f139d6177da41292a803321fc201f3e8bff03edb106f583782fc55f5100ad1c4"
+    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v8.0.2+0/OCCT.v8.0.2.x86_64-unknown-freebsd.tar.gz"
 [[OCCT]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "78e4aecdcc8bf5308e4b38ace088f4fc64580daa"
+git-tree-sha1 = "6c1da6d5de9e4d0a75649a834a9e58a634277112"
 os = "windows"
 
     [[OCCT.download]]
-    sha256 = "31b88d08b94eb9884036ef614abd547349018d8dda4ddd9167ae95b4cb48c16d"
-    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v7.9.3+0/OCCT.v7.9.3.x86_64-w64-mingw32-cxx11.tar.gz"
+    sha256 = "540975a96c1c0926a1db01698afc30a080223258c2ffe18c297940bba5581e28"
+    url = "https://github.com/JuliaBinaryWrappers/OCCT_jll.jl/releases/download/OCCT-v8.0.2+0/OCCT.v8.0.2.x86_64-w64-mingw32-cxx11.tar.gz"

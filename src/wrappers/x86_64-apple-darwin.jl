@@ -3,285 +3,285 @@ export libTKBO, libTKBRep, libTKBin, libTKBinL, libTKBinXCAF, libTKBool, libTKCA
 
 using FreeType2_jll
 JLLWrappers.@generate_wrapper_header("OCCT")
-JLLWrappers.@declare_library_product(libTKBO, "@rpath/libTKBO.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKBRep, "@rpath/libTKBRep.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKBin, "@rpath/libTKBin.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKBinL, "@rpath/libTKBinL.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKBinXCAF, "@rpath/libTKBinXCAF.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKBool, "@rpath/libTKBool.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKCAF, "@rpath/libTKCAF.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKCDF, "@rpath/libTKCDF.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKDEGLTF, "@rpath/libTKDEGLTF.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKDEIGES, "@rpath/libTKDEIGES.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKDEOBJ, "@rpath/libTKDEOBJ.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKDEPLY, "@rpath/libTKDEPLY.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKDESTEP, "@rpath/libTKDESTEP.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKDESTL, "@rpath/libTKDESTL.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKDEVRML, "@rpath/libTKDEVRML.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKFeat, "@rpath/libTKFeat.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKFillet, "@rpath/libTKFillet.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKG2d, "@rpath/libTKG2d.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKG3d, "@rpath/libTKG3d.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKGeomAlgo, "@rpath/libTKGeomAlgo.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKGeomBase, "@rpath/libTKGeomBase.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKHLR, "@rpath/libTKHLR.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKLCAF, "@rpath/libTKLCAF.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKMath, "@rpath/libTKMath.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKMesh, "@rpath/libTKMesh.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKOffset, "@rpath/libTKOffset.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKPrim, "@rpath/libTKPrim.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKRWMesh, "@rpath/libTKRWMesh.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKService, "@rpath/libTKService.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKShHealing, "@rpath/libTKShHealing.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKTopAlgo, "@rpath/libTKTopAlgo.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKV3d, "@rpath/libTKV3d.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKVCAF, "@rpath/libTKVCAF.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKXCAF, "@rpath/libTKXCAF.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKXMesh, "@rpath/libTKXMesh.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKXSBase, "@rpath/libTKXSBase.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKXml, "@rpath/libTKXml.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKXmlL, "@rpath/libTKXmlL.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKXmlXCAF, "@rpath/libTKXmlXCAF.7.9.dylib")
-JLLWrappers.@declare_library_product(libTKernel, "@rpath/libTKernel.7.9.dylib")
+JLLWrappers.@declare_library_product(libTKBO, "@rpath/libTKBO.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKBRep, "@rpath/libTKBRep.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKBin, "@rpath/libTKBin.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKBinL, "@rpath/libTKBinL.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKBinXCAF, "@rpath/libTKBinXCAF.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKBool, "@rpath/libTKBool.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKCAF, "@rpath/libTKCAF.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKCDF, "@rpath/libTKCDF.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKDEIGES, "@rpath/libTKDEIGES.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKDEGLTF, "@rpath/libTKDEGLTF.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKDEOBJ, "@rpath/libTKDEOBJ.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKDEPLY, "@rpath/libTKDEPLY.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKDESTEP, "@rpath/libTKDESTEP.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKDESTL, "@rpath/libTKDESTL.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKDEVRML, "@rpath/libTKDEVRML.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKFeat, "@rpath/libTKFeat.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKFillet, "@rpath/libTKFillet.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKG2d, "@rpath/libTKG2d.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKG3d, "@rpath/libTKG3d.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKGeomAlgo, "@rpath/libTKGeomAlgo.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKGeomBase, "@rpath/libTKGeomBase.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKHLR, "@rpath/libTKHLR.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKLCAF, "@rpath/libTKLCAF.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKMath, "@rpath/libTKMath.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKMesh, "@rpath/libTKMesh.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKOffset, "@rpath/libTKOffset.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKPrim, "@rpath/libTKPrim.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKRWMesh, "@rpath/libTKRWMesh.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKService, "@rpath/libTKService.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKShHealing, "@rpath/libTKShHealing.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKTopAlgo, "@rpath/libTKTopAlgo.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKV3d, "@rpath/libTKV3d.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKVCAF, "@rpath/libTKVCAF.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKXCAF, "@rpath/libTKXCAF.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKXMesh, "@rpath/libTKXMesh.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKXSBase, "@rpath/libTKXSBase.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKXml, "@rpath/libTKXml.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKXmlL, "@rpath/libTKXmlL.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKXmlXCAF, "@rpath/libTKXmlXCAF.8.0.dylib")
+JLLWrappers.@declare_library_product(libTKernel, "@rpath/libTKernel.8.0.dylib")
 function __init__()
     JLLWrappers.@generate_init_header(FreeType2_jll)
     JLLWrappers.@init_library_product(
         libTKBO,
-        "lib/libTKBO.7.9.3.dylib",
+        "lib/libTKBO.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKBRep,
-        "lib/libTKBRep.7.9.3.dylib",
+        "lib/libTKBRep.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKBin,
-        "lib/libTKBin.7.9.3.dylib",
+        "lib/libTKBin.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKBinL,
-        "lib/libTKBinL.7.9.3.dylib",
+        "lib/libTKBinL.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKBinXCAF,
-        "lib/libTKBinXCAF.7.9.3.dylib",
+        "lib/libTKBinXCAF.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKBool,
-        "lib/libTKBool.7.9.3.dylib",
+        "lib/libTKBool.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKCAF,
-        "lib/libTKCAF.7.9.3.dylib",
+        "lib/libTKCAF.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKCDF,
-        "lib/libTKCDF.7.9.3.dylib",
-        RTLD_LAZY | RTLD_DEEPBIND,
-    )
-
-    JLLWrappers.@init_library_product(
-        libTKDEGLTF,
-        "lib/libTKDEGLTF.7.9.3.dylib",
+        "lib/libTKCDF.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKDEIGES,
-        "lib/libTKDEIGES.7.9.3.dylib",
+        "lib/libTKDEIGES.8.0.2.dylib",
+        RTLD_LAZY | RTLD_DEEPBIND,
+    )
+
+    JLLWrappers.@init_library_product(
+        libTKDEGLTF,
+        "lib/libTKDEGLTF.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKDEOBJ,
-        "lib/libTKDEOBJ.7.9.3.dylib",
+        "lib/libTKDEOBJ.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKDEPLY,
-        "lib/libTKDEPLY.7.9.3.dylib",
+        "lib/libTKDEPLY.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKDESTEP,
-        "lib/libTKDESTEP.7.9.3.dylib",
+        "lib/libTKDESTEP.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKDESTL,
-        "lib/libTKDESTL.7.9.3.dylib",
+        "lib/libTKDESTL.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKDEVRML,
-        "lib/libTKDEVRML.7.9.3.dylib",
+        "lib/libTKDEVRML.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKFeat,
-        "lib/libTKFeat.7.9.3.dylib",
+        "lib/libTKFeat.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKFillet,
-        "lib/libTKFillet.7.9.3.dylib",
+        "lib/libTKFillet.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKG2d,
-        "lib/libTKG2d.7.9.3.dylib",
+        "lib/libTKG2d.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKG3d,
-        "lib/libTKG3d.7.9.3.dylib",
+        "lib/libTKG3d.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKGeomAlgo,
-        "lib/libTKGeomAlgo.7.9.3.dylib",
+        "lib/libTKGeomAlgo.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKGeomBase,
-        "lib/libTKGeomBase.7.9.3.dylib",
+        "lib/libTKGeomBase.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKHLR,
-        "lib/libTKHLR.7.9.3.dylib",
+        "lib/libTKHLR.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKLCAF,
-        "lib/libTKLCAF.7.9.3.dylib",
+        "lib/libTKLCAF.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKMath,
-        "lib/libTKMath.7.9.3.dylib",
+        "lib/libTKMath.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKMesh,
-        "lib/libTKMesh.7.9.3.dylib",
+        "lib/libTKMesh.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKOffset,
-        "lib/libTKOffset.7.9.3.dylib",
+        "lib/libTKOffset.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKPrim,
-        "lib/libTKPrim.7.9.3.dylib",
+        "lib/libTKPrim.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKRWMesh,
-        "lib/libTKRWMesh.7.9.3.dylib",
+        "lib/libTKRWMesh.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKService,
-        "lib/libTKService.7.9.3.dylib",
+        "lib/libTKService.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKShHealing,
-        "lib/libTKShHealing.7.9.3.dylib",
+        "lib/libTKShHealing.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKTopAlgo,
-        "lib/libTKTopAlgo.7.9.3.dylib",
+        "lib/libTKTopAlgo.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKV3d,
-        "lib/libTKV3d.7.9.3.dylib",
+        "lib/libTKV3d.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKVCAF,
-        "lib/libTKVCAF.7.9.3.dylib",
+        "lib/libTKVCAF.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKXCAF,
-        "lib/libTKXCAF.7.9.3.dylib",
+        "lib/libTKXCAF.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKXMesh,
-        "lib/libTKXMesh.7.9.3.dylib",
+        "lib/libTKXMesh.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKXSBase,
-        "lib/libTKXSBase.7.9.3.dylib",
+        "lib/libTKXSBase.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKXml,
-        "lib/libTKXml.7.9.3.dylib",
+        "lib/libTKXml.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKXmlL,
-        "lib/libTKXmlL.7.9.3.dylib",
+        "lib/libTKXmlL.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKXmlXCAF,
-        "lib/libTKXmlXCAF.7.9.3.dylib",
+        "lib/libTKXmlXCAF.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libTKernel,
-        "lib/libTKernel.7.9.3.dylib",
+        "lib/libTKernel.8.0.2.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
